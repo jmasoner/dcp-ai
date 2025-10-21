@@ -1,0 +1,9 @@
+[
+  {
+    "source": "copilot",
+    "target": "src/index.js",
+    "anchor": "@inject:main",
+    "mode": "replace",
+    "description": "Main entry point for dcp-ai"
+  }
+]
